@@ -1,0 +1,53 @@
+{
+  "name": "bobblehead",
+  "describe": {
+    "subject": "the person in the center",
+    "likeness": "Hair shape, length and color. Glasses shape and color. Face shape. Facial hair. Expression. Skin tone. Any feature people would recognize.",
+    "outfit": "Each garment with its color and pattern, simplified. Trousers and shoes if the photo does not show them.",
+    "head_back": "The back of the head is covered in the same hair down to the nape, both ears seen from behind, a little skin at the nape. No face visible. No neck, no body.",
+    "body_back": "Back of the shirt and collar around the skin-colored flat-topped neck stub, back of the arms, hands, trousers and shoes, same round black base. No head.",
+    "head_paint": "Hair: gray everywhere on top, sides and back. Skin: light tan on face, ears and underside of the jaw. Eyebrows: dark brown. Eyes: white with dark brown iris and black pupil, open, looking straight ahead.",
+    "body_paint": "Shirt: red. Neck stub and hands: light tan skin. Trousers: dark navy blue. Shoes: brown. Round base: solid black."
+  },
+  "height_mm": {"head": 62, "body": 90},
+  "spring": {"diameter_mm": 8, "length_mm": 35, "body_depth_mm": 12, "head_clear_mm": 13, "head_grip_mm": 7, "gap_mm": 3},
+  "printer": {
+    "vendor": "Creality",
+    "machine": "Creality Ender-3 S1 Plus 0.4 nozzle",
+    "process": "0.16mm Optimal @Creality Ender3S1Plus 0.4",
+    "filament": "Creality Generic PLA"
+  },
+  "palette": [
+    {"name": "gray", "rgb": [176, 176, 180]},
+    {"name": "skin", "rgb": [222, 165, 125]},
+    {"name": "black", "rgb": [32, 32, 34]},
+    {"name": "red", "rgb": [170, 40, 40]},
+    {"name": "navy", "rgb": [34, 48, 84]},
+    {"name": "brown", "rgb": [104, 68, 44]},
+    {"name": "white", "rgb": [238, 230, 208]}
+  ],
+  "merge": {},
+  "head": {
+    "regions": [
+      {"name": "skin", "color": "skin", "samples": [[222, 153, 109], [184, 121, 86], [135, 87, 61]]},
+      {"name": "hair", "color": "gray", "samples": [[199, 198, 201], [168, 166, 168], [133, 132, 133]]},
+      {"name": "brows", "color": "brown", "samples": [[70, 58, 52]], "views": ["front"], "boxes": {"front": [[340, 400, 492, 450], [528, 398, 682, 449]]}},
+      {"name": "eye white", "color": "white"},
+      {"name": "iris", "color": "brown"},
+      {"name": "pupil", "color": "black"}
+    ],
+    "shapes": [],
+    "eyes": {"centers": [[414, 489], [615, 489]], "half": [44, 17], "iris": 20, "pupil": 11}
+  },
+  "body": {
+    "regions": [
+      {"name": "skin", "color": "skin", "samples": [[216, 159, 112]], "y": [78, 95]},
+      {"name": "hands", "color": "skin", "samples": [[216, 159, 112]], "y": [28, 47]},
+      {"name": "shirt", "color": "red", "samples": [[170, 40, 40]], "y": [40, 90]},
+      {"name": "trousers", "color": "navy", "samples": [[37, 55, 90]], "y": [9, 40]},
+      {"name": "shoes", "color": "brown", "samples": [[99, 67, 48]], "y": [5, 14]},
+      {"name": "base", "color": "black", "samples": [[30, 30, 32]], "y": [-1, 14]}
+    ],
+    "shapes": []
+  }
+}

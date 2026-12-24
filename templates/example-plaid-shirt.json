@@ -1,0 +1,536 @@
+{
+ "name": "example",
+ "describe": {
+  "subject": "the person in the center",
+  "likeness": "Hair shape, length and color. Glasses shape and color. Face shape. Facial hair. Expression. Skin tone. Any feature people would recognize.",
+  "outfit": "Each garment with its color and pattern, simplified. Trousers and shoes if the photo does not show them.",
+  "head_back": "The back of the head is covered in the same hair down to the nape, both ears seen from behind, a little skin at the nape. No face visible. No neck, no body.",
+  "body_back": "Back of the shirt and collar around the skin-colored flat-topped neck stub, back of the arms, hands, trousers and shoes, same round black base. No head.",
+  "head_paint": "Hair: gray everywhere on top, sides and back. Skin: light tan on face, ears and underside of the jaw. Eyebrows: dark brown. Eyes: white with dark brown iris and black pupil, open, looking straight ahead.",
+  "body_paint": "Shirt: red. Neck stub and hands: light tan skin. Trousers: dark navy blue. Shoes: brown. Round base: solid black."
+ },
+ "height_mm": {
+  "head": 62,
+  "body": 90
+ },
+ "spring": {
+  "diameter_mm": 8,
+  "length_mm": 35,
+  "body_depth_mm": 12,
+  "head_clear_mm": 13,
+  "head_grip_mm": 7,
+  "gap_mm": 3
+ },
+ "printer": {
+  "vendor": "Creality",
+  "machine": "Creality Ender-3 S1 Plus 0.4 nozzle",
+  "process": "0.16mm Optimal @Creality Ender3S1Plus 0.4",
+  "filament": "Creality Generic PLA"
+ },
+ "palette": [
+  {
+   "name": "silver gray",
+   "rgb": [
+    176,
+    176,
+    180
+   ]
+  },
+  {
+   "name": "skin",
+   "rgb": [
+    222,
+    165,
+    125
+   ]
+  },
+  {
+   "name": "black",
+   "rgb": [
+    32,
+    32,
+    34
+   ]
+  },
+  {
+   "name": "forest green",
+   "rgb": [
+    38,
+    84,
+    62
+   ]
+  },
+  {
+   "name": "dusty blue",
+   "rgb": [
+    86,
+    122,
+    165
+   ]
+  },
+  {
+   "name": "navy",
+   "rgb": [
+    34,
+    48,
+    84
+   ]
+  },
+  {
+   "name": "brown",
+   "rgb": [
+    104,
+    68,
+    44
+   ]
+  },
+  {
+   "name": "cream",
+   "rgb": [
+    238,
+    230,
+    208
+   ]
+  }
+ ],
+ "merge": {},
+ "head": {
+  "regions": [
+   {
+    "name": "skin",
+    "color": "skin",
+    "samples": [
+     [
+      222,
+      153,
+      109
+     ],
+     [
+      184,
+      121,
+      86
+     ],
+     [
+      135,
+      87,
+      61
+     ],
+     [
+      211,
+      144,
+      96
+     ],
+     [
+      151,
+      99,
+      64
+     ],
+     [
+      175,
+      139,
+      119
+     ]
+    ]
+   },
+   {
+    "name": "hair",
+    "color": "silver gray",
+    "samples": [
+     [
+      199,
+      198,
+      201
+     ],
+     [
+      168,
+      166,
+      168
+     ],
+     [
+      133,
+      132,
+      133
+     ],
+     [
+      100,
+      95,
+      95
+     ]
+    ]
+   },
+   {
+    "name": "glasses",
+    "color": "black",
+    "samples": [
+     [
+      35,
+      34,
+      36
+     ],
+     [
+      72,
+      64,
+      60
+     ]
+    ]
+   },
+   {
+    "name": "brows",
+    "color": "brown",
+    "samples": [
+     [
+      70,
+      58,
+      52
+     ],
+     [
+      92,
+      80,
+      74
+     ]
+    ],
+    "views": [
+     "front"
+    ],
+    "boxes": {
+     "front": [
+      [
+       340,
+       400,
+       492,
+       447
+      ],
+      [
+       528,
+       398,
+       682,
+       446
+      ]
+     ]
+    }
+   },
+   {
+    "name": "eye white",
+    "color": "cream"
+   },
+   {
+    "name": "iris",
+    "color": "brown"
+   },
+   {
+    "name": "pupil",
+    "color": "black"
+   }
+  ],
+  "shapes": [
+   {
+    "view": "front",
+    "box": [
+     270,
+     600,
+     755,
+     960
+    ],
+    "region": "skin"
+   },
+   {
+    "view": "front",
+    "box": [
+     295,
+     440,
+     730,
+     595
+    ],
+    "region": "skin",
+    "only": [
+     "hair"
+    ],
+    "final": true
+   },
+   {
+    "view": "right",
+    "box": [
+     780,
+     400,
+     862,
+     452
+    ],
+    "region": "brows",
+    "only": [
+     "hair"
+    ]
+   },
+   {
+    "view": "right",
+    "box": [
+     770,
+     405,
+     960,
+     600
+    ],
+    "region": "skin",
+    "only": [
+     "hair"
+    ],
+    "final": true
+   },
+   {
+    "view": "left",
+    "box": [
+     162,
+     400,
+     244,
+     452
+    ],
+    "region": "brows",
+    "only": [
+     "hair"
+    ]
+   },
+   {
+    "view": "left",
+    "box": [
+     64,
+     405,
+     254,
+     600
+    ],
+    "region": "skin",
+    "only": [
+     "hair"
+    ],
+    "final": true
+   }
+  ],
+  "eyes": {
+   "centers": [
+    [
+     414,
+     489
+    ],
+    [
+     615,
+     489
+    ]
+   ],
+   "half": [
+    44,
+    17
+   ],
+   "iris": 20,
+   "pupil": 11
+  }
+ },
+ "body": {
+  "regions": [
+   {
+    "name": "skin",
+    "color": "skin",
+    "samples": [
+     [
+      216,
+      159,
+      112
+     ],
+     [
+      163,
+      111,
+      75
+     ]
+    ],
+    "y": [
+     78,
+     95
+    ]
+   },
+   {
+    "name": "hands",
+    "color": "skin",
+    "samples": [
+     [
+      216,
+      159,
+      112
+     ],
+     [
+      163,
+      111,
+      75
+     ],
+     [
+      196,
+      143,
+      103
+     ]
+    ],
+    "y": [
+     28,
+     47
+    ]
+   },
+   {
+    "name": "shirt",
+    "color": "forest green",
+    "y": [
+     40.5,
+     90
+    ],
+    "samples": [
+     [
+      51,
+      72,
+      87
+     ],
+     [
+      91,
+      98,
+      90
+     ],
+     [
+      76,
+      102,
+      133
+     ],
+     [
+      152,
+      157,
+      142
+     ],
+     [
+      41,
+      54,
+      72
+     ],
+     [
+      47,
+      62,
+      67
+     ],
+     [
+      74,
+      114,
+      170
+     ]
+    ],
+    "pattern": {
+     "type": "plaid",
+     "ground": "forest green",
+     "band": "dusty blue",
+     "cross": "navy",
+     "line": "cream",
+     "size_mm": 10.4,
+     "line_mm": 1.0
+    }
+   },
+   {
+    "name": "jeans",
+    "color": "navy",
+    "samples": [
+     [
+      37,
+      55,
+      90
+     ],
+     [
+      26,
+      38,
+      61
+     ]
+    ],
+    "y": [
+     9,
+     40.5
+    ]
+   },
+   {
+    "name": "shoes",
+    "color": "brown",
+    "samples": [
+     [
+      99,
+      67,
+      48
+     ],
+     [
+      86,
+      61,
+      45
+     ]
+    ],
+    "y": [
+     5,
+     14
+    ]
+   },
+   {
+    "name": "dark",
+    "color": "black",
+    "samples": [
+     [
+      30,
+      30,
+      32
+     ]
+    ],
+    "y": [
+     -1,
+     14
+    ]
+   }
+  ],
+  "shapes": [
+   {
+    "view": "front",
+    "flood": [
+     520,
+     500
+    ],
+    "region": "dark",
+    "tol": 11
+   },
+   {
+    "view": "front",
+    "box": [
+     470,
+     759,
+     575,
+     841
+    ],
+    "region": "jeans",
+    "only": [
+     "shirt"
+    ]
+   },
+   {
+    "view": "front",
+    "ellipse": [
+     446,
+     425,
+     19,
+     19
+    ],
+    "region": "dark"
+   },
+   {
+    "view": "front",
+    "ellipse": [
+     438,
+     557,
+     19,
+     19
+    ],
+    "region": "dark"
+   },
+   {
+    "view": "front",
+    "ellipse": [
+     432,
+     688,
+     19,
+     19
+    ],
+    "region": "dark"
+   }
+  ]
+ }
+}

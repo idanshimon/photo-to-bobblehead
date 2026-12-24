@@ -1,0 +1,13 @@
+numpy==2.5.5
+scipy==1.18.1
+trimesh==5.2.5
+manifold3d==4.0.0
+pillow==13.0.0
+scikit-image==0.26.0
+fast-simplification==0.2.0
+networkx==3.7
+requests==2.34.2
+mlx==0.32.5
+mlx-arsenal==0.20.0
+safetensors==0.8.0
+huggingface-hub==2.7.0

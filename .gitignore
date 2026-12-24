@@ -1,0 +1,16 @@
+# Photos, faces and finished models never belong in this repo
+*.png
+*.jpg
+*.jpeg
+*.heic
+*.webp
+*.stl
+*.3mf
+*.ply
+*.npz
+*.gcode
+!docs/test-figure.png
+.env*
+.venv/
+__pycache__/
+.DS_Store
