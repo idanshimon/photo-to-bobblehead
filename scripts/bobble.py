@@ -201,9 +201,13 @@ def check():
                 continue
             im = Image.open(p).convert("RGB").resize((g.shape[1], g.shape[0]))
             a = np.asarray(im).astype(float)
-            mg = ndimage.binary_fill_holes(np.abs(g - BG).sum(2) > 4)
-            bg = np.median(np.concatenate([a[:10].reshape(-1, 3), a[:, :10].reshape(-1, 3)]), 0)
-            ma = ndimage.binary_fill_holes(ndimage.binary_opening(np.linalg.norm(a - bg, axis=2) > 26, iterations=2))
+            mg = np.abs(g - BG).sum(2) > 4
+            edge = np.concatenate([a[:10].reshape(-1, 3), a[-10:].reshape(-1, 3), a[:, :10].reshape(-1, 3), a[:, -10:].reshape(-1, 3)])
+            bg = np.median(edge, 0)
+            noise = np.percentile(np.linalg.norm(edge - bg, axis=1), 99.5)      # low threshold, so white shoes or hair still count
+            ma = ndimage.binary_opening(np.linalg.norm(a - bg, axis=2) > max(7, noise + 3), iterations=2)
+            lb, n = ndimage.label(~ma)                                          # fill specks, keep real gaps such as between the legs
+            ma |= (np.bincount(lb.ravel(), minlength=n + 1) < 1500)[lb]
             iou = (ma & mg).sum() / (ma | mg).sum()
             bad += iou < 0.97
             print(part, view, "overlap", round(float(iou), 3), "OK" if iou >= 0.97 else "REPAINT THIS VIEW")

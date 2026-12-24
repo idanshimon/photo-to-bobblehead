@@ -4,9 +4,11 @@ Turn a photo of a person into a 3D-printable bobblehead: separate head and body,
 
 You get a color 3MF for OrcaSlicer or Bambu Studio, plus STL files.
 
-![The built-in test figure from four sides](docs/test-figure.png)
+![Example: photo, design, and the finished 3D model from the front, side and back](docs/example.jpg)
 
-*This is the made-up figure from the self-test, not a real result. It is built from simple shapes to check that everything works.*
+*Photo, design, then the finished 3D model. The person is invented: the photo was made with AI for this example.*
+
+Try the result: open [bobblehead_color.3mf](examples/bobblehead_color.3mf) in OrcaSlicer. The [photo](examples/photo.jpg) and [settings](examples/config.json) are there too.
 
 ## What you need
 
@@ -26,7 +28,7 @@ bash scripts/setup.sh
 ~/.cache/photo-to-bobblehead/.venv/bin/python scripts/selftest.py
 ```
 
-Setup downloads about 7.4 GB. Every self-test line should say `PASS`.
+Setup downloads about 7.4 GB. The self-test builds a [simple test figure](docs/test-figure.png), and every line should say `PASS`.
 
 Then send Hermes a photo and say "make a bobblehead from this photo".
 
@@ -45,9 +47,9 @@ Without Hermes, follow the steps in [SKILL.md](SKILL.md) by hand. The settings a
 
 - **Your photo leaves your computer.** It goes to the image service you choose. The 3D shapes are made locally. Ask people before you upload their photo.
 - **Use the 3MF for color.** Most slicers ignore color in STL files.
-- **Color is slow on a single-nozzle printer.** An 8-color figure 15.5 cm tall came to about 1,780 filament changes and 51 hours. Printing in one color and painting by hand is usually better.
-- **It's early.** Nobody has test-printed one yet, so the spring fit is unproven. The default joint is for a spring about 8 mm wide and 35 mm long.
+- **Color is slow on a single-nozzle printer.** The example above comes to about 900 filament changes and 25 hours. A figure in a plaid shirt came to about 1,780 changes and 51 hours. Printing in one color and painting by hand is usually better.
+- **It's early.** Nobody has test-printed one yet, so the spring fit is unproven. The default joint is for a spring about 8 mm wide and 35 mm long. The example uses a 6 mm one because its neck is thinner.
 
 ## License
 
-The code here is [MIT](LICENSE). The 3D model is downloaded separately and has its own license, the Tencent Hunyuan 3D 2.1 Community License, which does not cover the EU, UK or South Korea.
+The code here is [MIT](LICENSE). The 3D model is downloaded separately and has its own license, the Tencent Hunyuan 3D 2.1 Community License, which does not cover the EU, UK or South Korea. That also applies to models made with it, including the example 3MF.

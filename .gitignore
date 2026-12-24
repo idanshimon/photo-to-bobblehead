@@ -9,7 +9,11 @@
 *.ply
 *.npz
 *.gcode
+# The only exceptions: the made-up example and the test figure
 !docs/test-figure.png
+!docs/example.jpg
+!examples/photo.jpg
+!examples/bobblehead_color.3mf
 .env*
 .venv/
 __pycache__/

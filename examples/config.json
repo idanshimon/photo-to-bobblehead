@@ -1,0 +1,457 @@
+{
+ "name": "example",
+ "describe": {
+  "subject": "the woman in the center",
+  "likeness": "Chin-length smooth auburn bob with a full straight fringe, ends curving slightly inward. Round soft face, light freckles across nose and cheeks, brown eyes, medium-dark brown eyebrows partly under the fringe, muted rose lips, gentle closed-mouth smile. Fair skin. No glasses.",
+  "outfit": "Plain solid mustard-yellow crew-neck sweater with ribbed collar, cuffs and hem, no pattern. Dark indigo blue jeans. Simple white sneakers.",
+  "head_back": "The back of the head is fully covered by the same smooth auburn bob, ending in a clean straight line at chin height, a little skin at the nape below it. No face visible. No neck, no body.",
+  "body_back": "Back of the plain mustard sweater and ribbed collar around the skin-colored flat-topped neck stub, back of the arms, hands, dark blue jeans and white sneakers, same round black base. No head.",
+  "head_paint": "Hair: solid auburn everywhere on top, fringe, sides and back. Skin: light peach on face, ears and underside of the jaw. Eyebrows: dark brown. Eyes: white with dark brown iris and black pupil, open, looking straight ahead. Lips: muted rose.",
+  "body_paint": "Sweater: solid mustard yellow. Neck stub and hands: light peach skin. Jeans: dark navy blue. Sneakers: white. Round base: solid black."
+ },
+ "height_mm": {
+  "head": 62,
+  "body": 90
+ },
+ "spring": {
+  "diameter_mm": 6,
+  "length_mm": 35,
+  "body_depth_mm": 12,
+  "head_clear_mm": 13,
+  "head_grip_mm": 7,
+  "gap_mm": 3
+ },
+ "printer": {
+  "vendor": "Creality",
+  "machine": "Creality Ender-3 S1 Plus 0.4 nozzle",
+  "process": "0.16mm Optimal @Creality Ender3S1Plus 0.4",
+  "filament": "Creality Generic PLA"
+ },
+ "palette": [
+  {
+   "name": "auburn",
+   "rgb": [
+    150,
+    62,
+    28
+   ]
+  },
+  {
+   "name": "skin",
+   "rgb": [
+    244,
+    188,
+    152
+   ]
+  },
+  {
+   "name": "black",
+   "rgb": [
+    32,
+    32,
+    34
+   ]
+  },
+  {
+   "name": "mustard",
+   "rgb": [
+    226,
+    172,
+    24
+   ]
+  },
+  {
+   "name": "navy",
+   "rgb": [
+    30,
+    50,
+    92
+   ]
+  },
+  {
+   "name": "white",
+   "rgb": [
+    236,
+    234,
+    230
+   ]
+  },
+  {
+   "name": "brown",
+   "rgb": [
+    84,
+    52,
+    36
+   ]
+  },
+  {
+   "name": "rose",
+   "rgb": [
+    197,
+    95,
+    97
+   ]
+  }
+ ],
+ "merge": {},
+ "head": {
+  "regions": [
+   {
+    "name": "skin",
+    "color": "skin",
+    "samples": [
+     [
+      249,
+      192,
+      155
+     ],
+     [
+      230,
+      166,
+      128
+     ],
+     [
+      222,
+      159,
+      117
+     ],
+     [
+      189,
+      124,
+      87
+     ],
+     [
+      209,
+      145,
+      108
+     ]
+    ]
+   },
+   {
+    "name": "hair",
+    "color": "auburn",
+    "samples": [
+     [
+      169,
+      69,
+      33
+     ],
+     [
+      143,
+      51,
+      16
+     ],
+     [
+      108,
+      34,
+      8
+     ],
+     [
+      163,
+      75,
+      36
+     ],
+     [
+      85,
+      17,
+      2
+     ]
+    ]
+   },
+   {
+    "name": "lips",
+    "color": "rose",
+    "samples": [
+     [
+      197,
+      85,
+      89
+     ]
+    ],
+    "views": [
+     "front"
+    ],
+    "boxes": {
+     "front": [
+      [
+       386,
+       704,
+       644,
+       786
+      ]
+     ]
+    }
+   },
+   {
+    "name": "brows",
+    "color": "brown",
+    "samples": [
+     [
+      70,
+      45,
+      32
+     ],
+     [
+      95,
+      62,
+      44
+     ]
+    ],
+    "views": [
+     "front"
+    ],
+    "boxes": {
+     "front": [
+      [
+       376,
+       452,
+       470,
+       490
+      ],
+      [
+       552,
+       452,
+       648,
+       492
+      ]
+     ]
+    }
+   },
+   {
+    "name": "lashes",
+    "color": "black",
+    "samples": [
+     [
+      32,
+      25,
+      22
+     ],
+     [
+      53,
+      38,
+      29
+     ]
+    ],
+    "views": [
+     "front",
+     "right",
+     "left"
+    ],
+    "boxes": {
+     "front": [
+      [
+       345,
+       494,
+       466,
+       552
+      ],
+      [
+       555,
+       494,
+       678,
+       552
+      ]
+     ],
+     "right": [
+      [
+       800,
+       480,
+       1000,
+       570
+      ]
+     ],
+     "left": [
+      [
+       24,
+       480,
+       224,
+       570
+      ]
+     ]
+    }
+   },
+   {
+    "name": "eye white",
+    "color": "white"
+   },
+   {
+    "name": "iris",
+    "color": "brown"
+   },
+   {
+    "name": "pupil",
+    "color": "black"
+   }
+  ],
+  "shapes": [],
+  "eyes": {
+   "centers": [
+    [
+     410,
+     531
+    ],
+    [
+     611,
+     531
+    ]
+   ],
+   "half": [
+    47,
+    16
+   ],
+   "iris": 21,
+   "pupil": 11
+  },
+  "min_area": 6
+ },
+ "body": {
+  "regions": [
+   {
+    "name": "skin",
+    "color": "skin",
+    "samples": [
+     [
+      238,
+      178,
+      133
+     ],
+     [
+      200,
+      144,
+      103
+     ]
+    ],
+    "y": [
+     82,
+     95
+    ]
+   },
+   {
+    "name": "hands",
+    "color": "skin",
+    "samples": [
+     [
+      238,
+      178,
+      133
+     ],
+     [
+      200,
+      144,
+      103
+     ],
+     [
+      159,
+      115,
+      87
+     ]
+    ],
+    "y": [
+     35,
+     50
+    ]
+   },
+   {
+    "name": "sweater",
+    "color": "mustard",
+    "samples": [
+     [
+      233,
+      183,
+      19
+     ],
+     [
+      194,
+      149,
+      8
+     ],
+     [
+      213,
+      153,
+      17
+     ],
+     [
+      163,
+      118,
+      2
+     ]
+    ],
+    "y": [
+     46,
+     87
+    ]
+   },
+   {
+    "name": "jeans",
+    "color": "navy",
+    "samples": [
+     [
+      29,
+      54,
+      101
+     ],
+     [
+      22,
+      41,
+      79
+     ],
+     [
+      14,
+      38,
+      75
+     ]
+    ],
+    "y": [
+     10,
+     52
+    ]
+   },
+   {
+    "name": "sneakers",
+    "color": "white",
+    "samples": [
+     [
+      235,
+      234,
+      234
+     ],
+     [
+      173,
+      171,
+      170
+     ],
+     [
+      147,
+      142,
+      138
+     ]
+    ],
+    "y": [
+     5,
+     14
+    ]
+   },
+   {
+    "name": "base",
+    "color": "black",
+    "samples": [
+     [
+      48,
+      48,
+      47
+     ],
+     [
+      38,
+      38,
+      37
+     ]
+    ],
+    "y": [
+     -1,
+     7.5
+    ]
+   }
+  ],
+  "shapes": []
+ }
+}

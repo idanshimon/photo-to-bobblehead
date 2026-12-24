@@ -53,7 +53,7 @@ Run everything through `terminal`. `P` is a new project folder, one per person.
 5. **Shape.** `gen_shape.py P head`, then `gen_shape.py P body`. About 2 to 2.5 minutes each on the M5 Pro. For a quick look add `--octree 128 --steps 10` (about 30 s). Bad shape: change `--seed`.
 6. **Prep.** `bobble.py prep P` cleans the shapes, scales them to millimeters and renders guide views. Done when: both parts say `solid ok`.
 7. **Paint.** `images.py paint P`, then `bobble.py check P`. Done when: all 8 views say OK. For a failed view, delete its file and run `images.py paint P head:left`.
-8. **Colors.** Set `palette`, `regions`, `eyes` and `shapes` in `config.json` ([color settings](references/config.md), [worked example with glasses and a plaid shirt](templates/example-plaid-shirt.json)), then `bobble.py build P`. Look at `final/face.png`, `final/body.png` and `final/turnaround.png`, including the head from the side. Repeat until clean; one pass takes under 20 s.
+8. **Colors.** Set `palette`, `regions`, `eyes` and `shapes` in `config.json` ([color settings](references/config.md), [example with glasses and a plaid shirt](templates/example-plaid-shirt.json), [example with long hair and plain clothes](examples/config.json)), then `bobble.py build P`. Look at `final/face.png`, `final/body.png` and `final/turnaround.png`, including the head from the side. Repeat until clean; one pass takes under 20 s.
 9. **Export and slice.** `bobble.py export P`, then `bobble.py slice P`. Done when: every STL says `watertight True` and the slice reports time, filament and color changes.
 10. **Deliver.** Send `deliver/preview.png`, the color 3MF and the STLs. Include the spring size and the slicer's numbers.
 
@@ -70,6 +70,8 @@ Run everything through `terminal`. `P` is a new project folder, one per person.
 - **Draw the eyes with `eyes`.** Projected eyes come out ragged. The script refines the mesh there so they stay round.
 - **Gray specks on glasses or brows** are dark edge pixels matched to gray hair. Fix them with a `shapes` box on that view, `"only": ["hair"]` and `"final": true`.
 - **Gaps in the glasses frame** mean its lighter edge pixels went to hair or skin. Add a mid-gray sample such as `[72, 64, 60]` to the `glasses` region.
+- **Hair color on the eyelashes:** add a `lashes` region in black, limited to boxes around the eyes in the front and side views.
+- **"Neck stub is too thin":** set `spring.diameter_mm` to 6, or regenerate the body with a wider neck.
 - **Image services rate-limit.** `images.py` waits and rotates over the deployments, and skips files that already exist.
 - **Orca command line:** a profile must exist by its exact name, and every filament setting needs one value per color. `export` handles both.
 - Descriptions from `vision_analyze` exaggerate small flaws and miss others. Confirm a reported defect on a close-up crop before fixing it.
